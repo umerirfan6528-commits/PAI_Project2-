@@ -1,0 +1,15 @@
+file.env
+*.env
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+training_runs/
+.vercel/
+.vscode/
+*.log
+*.zip
+.DS_Store
+Thumbs.db

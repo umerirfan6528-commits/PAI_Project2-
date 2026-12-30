@@ -1,0 +1,17 @@
+Export evaluation | Logistic Regression C=10 | Option C | balanced weights
+scikit-learn 1.9.1
+Loaded: 2979   Train: 2383   Test: 596
+Stratified 80/20 split with seed 42 on the current database order.
+Correct: 435 / 596
+Test accuracy: 72.99%
+Macro F1: 0.6566
+              precision    recall  f1-score   support
+
+    Negative      0.692     0.568     0.624       111
+     Neutral      0.579     0.452     0.508       146
+    Positive      0.783     0.903     0.838       339
+
+    accuracy                          0.730       596
+   macro avg      0.685     0.641     0.657       596
+weighted avg      0.716     0.730     0.717       596
+
