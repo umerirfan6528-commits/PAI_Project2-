@@ -22,7 +22,7 @@ LABELS = ["Negative", "Neutral", "Positive"]
 
 
 def split_reviews(reviews):
-    # data.py has already cleaned the text and assigned labels from ratings.
+    # data.py Has already cleaned the text and assigned labels from ratings.
     reviews = reviews.assign(normalized=reviews["text"].map(option_c))
     train, test = train_test_split(
         reviews, test_size=0.20, stratify=reviews["label"], random_state=42
