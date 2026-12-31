@@ -20,7 +20,7 @@ def create_app():
                 "Place run_local.py next to requirements.txt in the project folder."
             )
 
-    # Use the same app discovery as: python -m flask --app api.index routes
+    # Use the same app Discovery as: python -m flask --app api.index routes
     app = ScriptInfo(app_import_path="api.index").load_app()
 
     @app.get("/")
