@@ -16,7 +16,7 @@ def fetch_reviews():
         batch = (
             client.table("tmdb_reviews")
             .select("review_text,rating")
-            .range(start, start + step - 1)
+            .range(start,start + step - 1)
             .execute()
             .data
         )
