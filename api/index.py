@@ -17,7 +17,7 @@ model = joblib.load(Path(__file__).parent / "model.joblib")
 def predict():
     text = (request.get_json(silent=True) or {}).get("text", "").strip()[:3000]
     if not text:
-        return jsonify({"error": "Please enter a review"}),400
+        return jsonify({"error":"Please enter a review"}),400
     cleaned = clean_text(text)
     label = model.predict([cleaned])[0]
     probs = dict(zip(model.classes_, model.predict_proba([cleaned])[0].round(3).tolist()))
