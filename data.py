@@ -43,7 +43,7 @@ def load_dataset():
     df = df[df["text"].str.len() > 0]
     df = df.drop_duplicates(subset="text")
     df["label"] = df["rating"].apply(to_label)
-    return df[["text", "label"]].reset_index(drop=True)
+    return df[["text","label"]].reset_index(drop=True)
  
 if __name__ == "__main__":
     df = load_dataset()
